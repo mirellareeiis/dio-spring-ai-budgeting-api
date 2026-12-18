@@ -1,8 +1,6 @@
 # API Inteligente de Orçamento com Spring Boot e Spring AI
 
-> **Rascunho para revisão:** este README foi preparado como ponto de partida.
-> Antes de publicar, revise o texto, ajuste com as suas palavras e confirme
-> que cada trecho reflete o que você realmente executou e aprendeu.
+
 
 Projeto desenvolvido a partir do desafio final da trilha de Spring Boot da
 [DIO (Digital Innovation One)](https://github.com/digitalinnovationone/dio-spring-boot-learning-track),
